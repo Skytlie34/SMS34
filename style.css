@@ -1,4 +1,4 @@
-/* Шрифты: файлы кладём в fonts/ */
+/* Шрифты: в папку fonts/ */
 @font-face{font-family:"SouthGhetto";src:local("SouthGhetto"),local("South Ghetto"),url("fonts/SouthGhetto.ttf");font-display:swap}
 @font-face{font-family:"STENGAZETA";src:local("STENGAZETA"),local("Stengazeta"),url("fonts/STENGAZETA.ttf");font-display:swap}
 
@@ -29,6 +29,7 @@ img{display:block;max-width:none}
 /* Main */
 #main{position:relative;flex-direction:column;padding-bottom:calc(60*var(--u))}
 .login{position:absolute;top:calc(34*var(--u));right:calc(117*var(--u));padding:calc(22*var(--u)) calc(15*var(--u)) calc(18*var(--u));border-radius:calc(8*var(--u));background:var(--red);color:#fff;font:400 calc(34*var(--u))/1 var(--poster);text-transform:uppercase}
+.login-in{font-family:var(--display);}
 .login:hover{opacity:.85}
 .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;margin-top:calc(241*var(--u));padding-left:calc(42*var(--u))}
 .hero>img{width:calc(627*var(--u));image-rendering:pixelated}
@@ -68,7 +69,7 @@ img{display:block;max-width:none}
 .photo{width:calc(977*var(--u));border-radius:calc(44*var(--u))}
 #kaban .smile{width:calc(60*var(--u));margin-top:calc(56*var(--u))}
 
-/* Телефон */
+/* Связь */
 @media (max-width:800px){
   :root{--u:calc(100vw / 900)}
   #p404,#kaban{--u:min(calc(100vw / 1200),calc(100vh / 1024))}

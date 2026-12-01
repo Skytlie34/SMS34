@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&family=Russo+One&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="goysc.css">
+<script src="player.js" defer></script>
 </head>
 <body>
 
@@ -51,9 +53,79 @@
   <a class="smile" href="#main" aria-label="На главную"><img src="img/smile.png" alt=""></a>
 </section>
 
+<!-- ГОЙСЦЬ -->
+<section class="page" id="goysc">
+  <h1 class="gtitle">Ты гойсць</h1>
+<div class="gl">
+  <details>
+    <summary class="gl-item">
+      <img src="img/Music.webp" alt="Музыка">
+    </summary>
+    <ul>
+      <li><a href="#mash">— Машинимы OST</a></li>
+      <li><a href="#p1234">— 1234</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary class="gl-item">
+      <img src="img/Video.png" alt="Видео">
+    </summary>
+    <ul>
+      <li><a href="https://www.youtube.com/@Skytlie_34"
+        target="_blank" rel="noopener">— Skytlie</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary class="gl-item">
+      <img src="img/literature.webp" alt="Литература">
+    </summary>
+    <ul>
+      <li><a href="docs/evr.pdf"
+        target="_blank" rel="noopener">— Еврейская Империя</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary class="gl-item">
+      <img src="img/art.webp" alt="Арты">
+    </summary>
+    <ul>
+      <li><a href="#p404">— Галерея</a></li>
+    </ul>
+  </details>
+</div>
+  <a class="smile back" href="#main" aria-label="Назад"><img src="img/smile.png" alt=""></a>
+</section>
+
+<!-- ===== МАШ ===== -->
+<section class="page" id="mash">
+  <h1 class="gtitle">Машинимы OST</h1>
+  <div class="stage">
+    <div class="player" data-src="music/mash/Dr_robornick13, Skytlie - No2.mp3"></div>
+  </div>
+  <a class="smile back" href="#goysc" aria-label="Назад"><img src="img/smile.png" alt=""></a>
+</section>
+
+<!-- ===== 1234 ===== -->
+<section class="page" id="p1234">
+  <h1 class="gtitle spaced">1234</h1>
+  <div class="stage four">
+    <div class="player" data-src="music/1234/Shon3000, Skytlie - 1 подход - 1 чидормот.mp3"></div>
+    <div class="player" data-src="music/1234/Shon3000, Chegeryx - 2 вайбика 2 антихайпика.mp3"></div>
+    <div class="player" data-src="music/1234/Shon3000, Skytlie - 3 часа 3 говна.mp3"></div>
+    <div class="player" data-src="music/1234/Shon3000, Chegeryx, Skytlie - 4 лотка 4 глотка.mp3"></div>
+  </div>
+  <a class="smile back" href="#goysc" aria-label="Назад"><img src="img/smile.png" alt=""></a>
+</section>
+
+
 <!-- MainСЦЬ -->
 <main class="page" id="main">
-  <a class="login" href="#p404">Lox in</a>
+  <a class="login" href="#p404">
+    <span>LOX</span> <span class="login-in">IN</span>
+  </a>
 
   <header class="hero">
     <img src="img/smile.png" alt="">
@@ -62,16 +134,16 @@
 
   <nav class="cards">
     <a class="card" href="#server">
-      <div class="pic"><img src="img/boar.webp" alt="Майнкрафт-кабан"></div>
+      <div class="pic"><img src="img/boar.webp"></div>
       <b>SMS</b><small>Майнкрафт сервер</small>
     </a>
     <a class="card" href="#p404">
       <div class="pic"><em class="wip">In<br>progress...</em></div>
       <b>Час Крысы</b><small>Наши партнёры</small>
     </a>
-    <a class="card" href="docs/evr.pdf" target="_blank" rel="noopener">
-  <div class="pic"><img src="img/BookAndQuillNew.webp" alt="Книга с пером"></div>
-  <b>Еврейская Империя</b><small>Наша История</small>
+    <a class="card" href="#goysc">
+  <div class="pic"><img src="img/bumazhnaja-svinka.jpg"></div>
+  <b>ANTIHYPE34</b><small>Контент</small>
 </a>
   </nav>
 
