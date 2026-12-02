@@ -87,7 +87,7 @@
     layer.style.setProperty('--tick', d + 'ms');   // скольжение длится ровно один ход
     els.forEach(function (el, i) { place(el, snake[i]); });
     render();
-    if (!carrot) { state = 'win'; show('Победа!', 'Нажми стрелку'); return; }
+    if (!carrot) { state = 'win'; show('Фига ты ГОЙ!', 'Нажми стрелку'); return; }
     timer = setTimeout(tick, d);
   }
 
