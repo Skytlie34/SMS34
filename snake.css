@@ -1,0 +1,36 @@
+/* ===== Змейка: семейство кабанов (страница #zmeika) ===== */
+#zmeika:target~#main{display:none}
+#zmeika{--u:min(calc(100vw / 1440),calc(100vh / 1257));align-items:center;justify-content:center}
+.zwrap{display:flex}
+.zfield{position:relative;width:calc(1257*var(--u));height:calc(1257*var(--u));touch-action:none}
+.zboard{display:grid;grid-template:repeat(10,1fr) / repeat(10,1fr);gap:calc(10*var(--u));width:100%;height:100%;padding:calc(10*var(--u));background:var(--red)}
+.zc{background:#fff center / contain no-repeat;image-rendering:pixelated}
+.zc.carrot{background-image:url("img/Carrot.webp");background-size:88%}
+/* кабаны — отдельные спрайты, которые плавно скользят между клетками */
+.zlayer{position:absolute;inset:0;pointer-events:none;--cell:calc(114.7*var(--u));--pitch:calc(124.7*var(--u))}
+.zs{position:absolute;left:0;top:0;width:var(--cell);height:var(--cell);background:center / contain no-repeat;image-rendering:pixelated;transform:translate(calc(10*var(--u) + var(--x)*var(--pitch)),calc(10*var(--u) + var(--y)*var(--pitch)));transition:transform var(--tick,200ms) linear}
+.zs.head{background-image:url("img/br1616.png");background-size:88%;z-index:2}
+.zs.body{background-image:url("img/boar.png");background-size:50%}
+
+/* сообщение «игра окончена» */
+.zmsg{z-index:5;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:calc(40*var(--u)) calc(60*var(--u));text-align:center;background:#fff;border:calc(10*var(--u)) solid var(--red);font:400 calc(64*var(--u))/1.2 var(--display);text-transform:uppercase;color:var(--red)}
+.zmsg small{display:block;margin-top:calc(16*var(--u));font:400 calc(28*var(--u))/1.2 var(--text);text-transform:none;color:#000}
+.zmsg:empty{display:none}
+
+/* правая колонка: рисунок сверху, счётчик снизу */
+.zside{display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:calc(183*var(--u));padding:calc(30*var(--u)) 0 calc(36*var(--u));text-align:center}
+.zhero{display:flex;flex-direction:column;align-items:center}
+.zhero .smile{width:calc(56*var(--u))}
+.stick{width:calc(70*var(--u));height:auto;margin-top:calc(6*var(--u))}
+.zhero p{margin-top:calc(14*var(--u));font:400 calc(34*var(--u))/1 var(--display);text-transform:uppercase;white-space:nowrap}
+.zhero small{display:block;margin-top:calc(14*var(--u));font-size:calc(16*var(--u));color:var(--mute)}
+.zscore{display:flex;align-items:center;gap:calc(4*var(--u));font:400 calc(62*var(--u))/1 var(--display)}
+.zscore img{width:calc(80*var(--u));image-rendering:pixelated}
+
+@media (max-width:800px){
+  #zmeika{--u:calc(100vw / 1290);align-items:flex-start}
+  .zwrap{flex-direction:column}
+  .zside{flex-direction:row;width:100%;padding:calc(40*var(--u)) calc(30*var(--u))}
+  .zhero p{font-size:calc(50*var(--u))}
+  .zhero small{display:none}
+}
